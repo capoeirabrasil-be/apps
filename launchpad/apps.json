@@ -75,12 +75,11 @@
       "section": "other",
       "id": "rota-pra-roda",
       "name": "Rota Pra Roda",
-      "description": "A worldwide Agenda focused on Capoeira events",
+      "description": "All Capoeira Events, one app",
       "icon": "https://www.google.com/s2/favicons?domain=rota-pra-roda.app&sz=128",
-      "web": "https://rota-pra-roda.app",
+      "web": "http://rota-pra-roda.app",
       "appstore": "",
-      "playstore": "",
-      "soon": true
+      "playstore": ""
     }
   ]
 }
