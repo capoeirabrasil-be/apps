@@ -64,6 +64,12 @@ def main(xlsx):
                     todo.append(f"{name}: look up {k} link")
             elif v and not v.startswith("http"):
                 a[k] = ""
+        if "drive.google.com" in a["icon"]:
+            # A Drive share link is a web page, not an image: keep the stored icon file
+            # (put the image in launchpad/icons/ when adding a new app).
+            a["icon"] = prev.get("icon", "")
+            if not a["icon"]:
+                todo.append(f"{name}: save the Drive icon into launchpad/icons/")
         if a["icon"] and not a["icon"].startswith(("http", "icons/", "img/")):
             a["icon"] = "icons/" + a["icon"]
         apps.append(a)
